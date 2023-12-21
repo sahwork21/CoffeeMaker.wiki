@@ -1,6 +1,6 @@
 ## UML Diagram
 
-![](https://github.ncsu.edu/engr-csc326-fall2023/csc326-OBP-201-1/blob/yannare/UML_updatedOrders/CoffeeMaker/images/UMLDiagramUpdatedOrders.png)
+![](CoffeeMaker/images/CoffeeMakerUMLRoles.png)
 
 ### DESCRIPTION:
 
