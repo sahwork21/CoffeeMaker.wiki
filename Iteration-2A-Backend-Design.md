@@ -1,6 +1,6 @@
 ## UML Diagram
 
-![](CoffeeMaker/images/CoffeeMakerUMLRoles.png)
+![](https://github.com/sahwork21/CoffeeMaker/blob/af904b56bfbbc796df9ac3b21bd168787dabe59a/CoffeeMaker/images/CoffeeMakerUMLRoles.png)
 
 ### DESCRIPTION:
 
